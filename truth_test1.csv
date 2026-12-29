@@ -1,0 +1,5 @@
+event_type,start_s,end_s
+drowsiness,10,14
+yawning,20,23
+head_distraction,30,34
+phone_usage,40,43
